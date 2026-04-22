@@ -1,0 +1,27 @@
+# Unity 生成目录（如果以后把这份和原工程合并成完整工程再 push）
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+# Unity 自动生成的 .meta/asmdef 缓存
+*.tmp
+*.user
+*.pidb
+*.booproj
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
